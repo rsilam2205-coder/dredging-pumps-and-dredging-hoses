@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QianLi DredgeHose — Professional Dredging Hose Manufacturer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+
+:root{
+  --blue:       #1a5fba;
+  --blue-dark:  #0f3d7a;
+  --blue-mid:   #1e6dd4;
+  --blue-light: #e8f2ff;
+  --blue-pale:  #f0f6ff;
+  --teal:       #0d9aa8;
+  --teal-light: #e0f7f9;
+  --orange:     #f06a1a;
+  --orange-lt:  #fff3ec;
+  --slate:      #1c2b3a;
+  --slate-mid:  #2e4460;
+  --text:       #1c2b3a;
+  --text-mid:   #3a526a;
+  --text-muted: #6a82a0;
+  --border:     #dce8f5;
+  --surface:    #f7faff;
+  --white:      #ffffff;
+  --shadow-sm:  0 2px 12px rgba(26,95,186,.08);
+  --shadow-md:  0 6px 28px rgba(26,95,186,.13);
+  --shadow-lg:  0 16px 48px rgba(26,95,186,.16);
+}
+
+body{font-family:'Inter',sans-serif;font-size:15px;color:var(--text);background:#fff;line-height:1.65}
+
+/* ── UTILITY BAR ── */
+.topbar{background:var(--slate);padding:8px 0;font-size:12.5px;color:rgba(255,255,255,.65)}
+.topbar-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.topbar a{color:rgba(255,255,255,.85);text-decoration:none;transition:color .2s}
+.topbar a:hover{color:#fff}
+.topbar-left{display:flex;gap:24px;align-items:center}
+.topbar-left span{display:flex;align-items:center;gap:6px}
+.topbar-right{display:flex;gap:18px;align-items:center}
+.tb-icon{width:14px;height:14px;opacity:.7}
+
+/* ── HEADER ── */
+header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:200;box-shadow:var(--shadow-sm)}
+.header-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;align-items:center;gap:32px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.logo-mark{width:44px;height:44px;background:var(--blue);border-radius:8px;display:flex;align-items:center;justify-content:center}
+.logo-mark svg{width:26px;height:26px}
+.logo-wordmark .name{font-family:'Poppins',sans-serif;font-size:18px;font-weight:700;color:var(--slate);letter-spacing:-.2px;line-height:1.1}
+.logo-wordmark .sub{font-size:10.5px;color:var(--text-muted);letter-spacing:.5px;text-transform:uppercase}
+
+nav{display:flex;align-items:center;gap:2px;flex:1}
+.nav-item{position:relative}
+.nav-link{display:flex;align-items:center;gap:4px;padding:8px 13px;font-size:13.5px;font-weight:500;color:var(--text-mid);text-decoration:none;border-radius:6px;white-space:nowrap;transition:background .2s,color .2s;cursor:pointer}
+.nav-link:hover,.nav-link.active{background:var(--blue-pale);color:var(--blue)}
+.nav-link svg{width:12px;height:12px;opacity:.6;transition:transform .2s}
+.nav-item:hover .nav-link svg{transform:rotate(180deg)}
+
+/* Dropdown */
+.dropdown{position:absolute;top:calc(100% + 6px);left:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow-md);min-width:220px;padding:8px;opacity:0;pointer-events:none;transform:translateY(-6px);transition:opacity .2s,transform .2s;z-index:300}
+.nav-item:hover .dropdown{opacity:1;pointer-events:all;transform:translateY(0)}
+.dd-link{display:block;padding:9px 14px;font-size:13px;color:var(--text-mid);text-decoration:none;border-radius:6px;transition:background .15s,color .15s}
+.dd-link:hover{background:var(--blue-pale);color:var(--blue)}
+
+.header-cta{margin-left:auto;display:flex;align-items:center;gap:10px;flex-shrink:0}
+.btn-ghost{padding:8px 18px;font-size:13.5px;font-weight:500;color:var(--blue);border:1.5px solid var(--blue);border-radius:7px;text-decoration:none;transition:background .2s,color .2s}
+.btn-ghost:hover{background:var(--blue);color:#fff}
+.btn-primary{padding:9px 22px;font-size:13.5px;font-weight:600;background:var(--orange);color:#fff;border-radius:7px;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s}
+.btn-primary:hover{background:#d45810;transform:translateY(-1px)}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(108deg,var(--blue-dark) 0%,var(--blue-mid) 55%,#1a8ab5 100%);position:relative;overflow:hidden;padding:90px 0 80px}
+.hero-bg-shape{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-bg-shape::before{content:'';position:absolute;right:-200px;top:-150px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.06) 0%,transparent 65%)}
+.hero-bg-shape::after{content:'';position:absolute;left:35%;bottom:-100px;width:600px;height:3px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent)}
+.hero-grid{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 49px,rgba(255,255,255,.025) 49px,rgba(255,255,255,.025) 50px),repeating-linear-gradient(90deg,transparent,transparent 49px,rgba(255,255,255,.025) 49px,rgba(255,255,255,.025) 50px);pointer-events:none}
+
+.hero-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1fr 480px;gap:64px;align-items:center;position:relative;z-index:2}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:50px;padding:5px 14px 5px 6px;margin-bottom:22px}
+.hero-pill-dot{width:22px;height:22px;background:var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.hero-pill-dot svg{width:12px;height:12px}
+.hero-pill span{font-size:12px;font-weight:500;color:rgba(255,255,255,.9);letter-spacing:.3px}
+.hero h1{font-family:'Poppins',sans-serif;font-size:clamp(36px,4.5vw,58px);font-weight:800;line-height:1.08;color:#fff;margin-bottom:22px;letter-spacing:-1px}
+.hero h1 em{color:#7dd3fc;font-style:normal}
+.hero-desc{font-size:16px;color:rgba(255,255,255,.72);line-height:1.8;max-width:500px;margin-bottom:36px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero-btn-primary{display:inline-flex;align-items:center;gap:8px;padding:14px 30px;background:var(--orange);color:#fff;font-size:14.5px;font-weight:600;border-radius:8px;text-decoration:none;transition:background .2s,transform .15s}
+.hero-btn-primary:hover{background:#d45810;transform:translateY(-2px)}
+.hero-btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;background:rgba(255,255,255,.1);color:#fff;font-size:14.5px;font-weight:500;border-radius:8px;border:1.5px solid rgba(255,255,255,.25);text-decoration:none;transition:background .2s,border-color .2s}
+.hero-btn-secondary:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.15);border-radius:10px;overflow:hidden}
+.hero-stat{background:rgba(255,255,255,.06);padding:20px 16px;text-align:center;transition:background .2s}
+.hero-stat:hover{background:rgba(255,255,255,.1)}
+.hero-stat-num{font-family:'Poppins',sans-serif;font-size:32px;font-weight:800;color:#fff;line-height:1}
+.hero-stat-unit{font-size:16px;font-weight:600;color:rgba(255,255,255,.7)}
+.hero-stat-label{font-size:11.5px;color:rgba(255,255,255,.5);margin-top:5px;letter-spacing:.3px}
+
+/* Right panel */
+.hero-panel{background:rgba(255,255,255,.07);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.hero-panel-title{font-size:11px;font-weight:600;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:2px;margin-bottom:4px}
+.panel-product{display:flex;align-items:center;gap:14px;padding:12px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:10px;text-decoration:none;transition:background .2s,border-color .2s;cursor:pointer}
+.panel-product:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25)}
+.pp-icon{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px}
+.pp-name{font-size:13.5px;font-weight:600;color:#fff;line-height:1.2}
+.pp-sub{font-size:11.5px;color:rgba(255,255,255,.5);margin-top:2px}
+.pp-arrow{margin-left:auto;color:rgba(255,255,255,.35);flex-shrink:0;transition:transform .2s,color .2s}
+.panel-product:hover .pp-arrow{transform:translateX(4px);color:rgba(255,255,255,.7)}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:#fff;border-bottom:1px solid var(--border);padding:18px 0}
+.trust-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:9px;color:var(--text-mid);font-size:13px;font-weight:500}
+.trust-icon{width:36px;height:36px;background:var(--blue-pale);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.trust-icon svg{width:18px;height:18px;color:var(--blue)}
+.trust-divider{width:1px;height:28px;background:var(--border)}
+
+/* ── PRODUCT CENTER (Hydroman style) ── */
+.section{padding:80px 0}
+.section-alt{background:var(--surface)}
+.container{max-width:1280px;margin:0 auto;padding:0 32px}
+
+.sec-eyebrow{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:10px}
+.sec-title{font-family:'Poppins',sans-serif;font-size:clamp(26px,3vw,38px);font-weight:700;color:var(--slate);line-height:1.15;letter-spacing:-.5px;margin-bottom:12px}
+.sec-sub{font-size:15px;color:var(--text-muted);max-width:580px;line-height:1.75}
+.sec-line{width:48px;height:3px;background:var(--orange);border-radius:2px;margin:14px 0 0}
+.sec-head-row{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;flex-wrap:wrap;gap:16px}
+
+/* Product center tabs */
+.prod-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:36px}
+.prod-tab{padding:8px 20px;font-size:13px;font-weight:500;border-radius:6px;border:1.5px solid var(--border);background:#fff;color:var(--text-muted);cursor:pointer;transition:all .2s}
+.prod-tab.active,.prod-tab:hover{border-color:var(--blue);background:var(--blue);color:#fff}
+
+/* Main product grid — Hydroman tile style */
+.product-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product-tile{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:box-shadow .25s,transform .2s,border-color .25s;cursor:pointer;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.product-tile:hover{box-shadow:var(--shadow-lg);transform:translateY(-5px);border-color:var(--blue)}
+.pt-visual{height:190px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pt-badge{position:absolute;top:12px;left:12px;font-size:10.5px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:4px 11px;border-radius:5px;color:#fff}
+.pt-body{padding:22px 22px 20px;flex:1;display:flex;flex-direction:column}
+.pt-category{font-size:11px;font-weight:600;color:var(--teal);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:7px}
+.pt-name{font-family:'Poppins',sans-serif;font-size:18px;font-weight:700;color:var(--slate);line-height:1.2;margin-bottom:9px}
+.pt-desc{font-size:13px;color:var(--text-muted);line-height:1.7;flex:1;margin-bottom:16px}
+.pt-specs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.pt-spec{display:flex;align-items:center;gap:4px;font-size:11.5px;font-weight:500;color:var(--blue);background:var(--blue-pale);padding:4px 10px;border-radius:4px}
+.pt-link{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--blue);margin-top:auto}
+.pt-link svg{width:15px;height:15px;transition:transform .2s}
+.product-tile:hover .pt-link svg{transform:translateX(4px)}
+
+/* Wide featured product tile */
+.product-tile.wide{grid-column:span 2}
+.product-tile.wide .pt-visual{height:220px}
+.product-tile.wide .pt-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:0}
+.product-tile.wide .pt-visual{height:100%;min-height:220px;border-radius:0}
+
+/* ── COLOUR THEMES FOR VISUALS ── */
+.vis-blue{background:linear-gradient(135deg,#dbeafe 0%,#bfdbfe 100%)}
+.vis-teal{background:linear-gradient(135deg,#ccfbf1 0%,#99f6e4 100%)}
+.vis-amber{background:linear-gradient(135deg,#fef9c3 0%,#fde68a 100%)}
+.vis-indigo{background:linear-gradient(135deg,#e0e7ff 0%,#c7d2fe 100%)}
+.vis-sky{background:linear-gradient(135deg,#e0f2fe 0%,#bae6fd 100%)}
+.vis-slate{background:linear-gradient(135deg,#f1f5f9 0%,#e2e8f0 100%)}
+
+/* Hose illustrations */
+.hose-illus{display:flex;align-items:center;gap:0}
+.h-flange{width:18px;height:52px;border-radius:4px;flex-shrink:0;border:2px solid rgba(0,0,0,.12)}
+.h-body{flex:1;height:38px;position:relative;overflow:hidden}
+.h-body-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;letter-spacing:1.5px;opacity:.55;text-transform:uppercase}
+.stripe-pipe{background:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0px,rgba(0,0,0,.06) 16px,transparent 16px,transparent 20px)}
+.h-rib{position:absolute;top:0;bottom:0;width:3px;background:rgba(0,0,0,.1)}
+
+/* Badge colours */
+.badge-blue{background:var(--blue)}
+.badge-teal{background:var(--teal)}
+.badge-orange{background:var(--orange)}
+.badge-slate{background:var(--slate-mid)}
+
+/* ── ABOUT SPLIT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-media{position:relative}
+.about-main-img{width:100%;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--blue-dark) 0%,var(--blue-mid) 100%);height:380px;display:flex;align-items:center;justify-content:center}
+.about-float-card{position:absolute;bottom:-20px;right:-20px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow-md);min-width:180px}
+.afc-num{font-family:'Poppins',sans-serif;font-size:36px;font-weight:800;color:var(--blue);line-height:1}
+.afc-label{font-size:12.5px;color:var(--text-muted);margin-top:4px}
+.about-text .tag-line{font-size:16px;font-style:italic;color:var(--blue);font-weight:500;margin:20px 0 16px;border-left:3px solid var(--orange);padding-left:16px;line-height:1.6}
+.about-points{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.about-points li{display:flex;align-items:flex-start;gap:12px;font-size:14px;color:var(--text-mid)}
+.ap-check{width:22px;height:22px;background:var(--blue-pale);border-radius:5px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.ap-check svg{width:13px;height:13px;color:var(--blue)}
+
+/* ── STRUCTURE / TECH ── */
+.tech-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.layer-diagram{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:28px;box-shadow:var(--shadow-sm)}
+.ld-title{font-size:11px;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:2px;margin-bottom:20px;text-align:center}
+.layers{display:flex;flex-direction:column;gap:3px}
+.layer{display:flex;align-items:center;padding:0 18px;height:48px;font-size:13px;font-weight:600;letter-spacing:.3px;position:relative;cursor:default;transition:filter .2s}
+.layer:hover{filter:brightness(1.06)}
+.l-outer{background:#1e3a5f;color:#a8c4e8;border-radius:8px 8px 0 0}
+.l-sbr{background:#1e4f8f;color:#b8d4f5}
+.l-fabric{background:#2166c4;color:#c8def8}
+.l-steel{background:#3a80d4;color:#d8eeff}
+.l-tube{background:linear-gradient(90deg,#0f7a8a,#0d9aa8);color:#ccf5f9;border-radius:0 0 8px 8px}
+.layer-num{width:24px;height:24px;background:rgba(255,255,255,.15);border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;margin-right:12px;flex-shrink:0}
+.layer-right{margin-left:auto;font-size:10.5px;font-weight:400;opacity:.65}
+
+.tech-points{display:flex;flex-direction:column;gap:22px}
+.tp-item{display:flex;gap:16px}
+.tp-dot{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tp-dot-blue{background:var(--blue-pale)}
+.tp-dot-blue svg{color:var(--blue)}
+.tp-dot-teal{background:var(--teal-light)}
+.tp-dot-teal svg{color:var(--teal)}
+.tp-dot-orange{background:var(--orange-lt)}
+.tp-dot-orange svg{color:var(--orange)}
+.tp-dot svg{width:20px;height:20px}
+.tp-title{font-size:15px;font-weight:600;color:var(--slate);margin-bottom:4px}
+.tp-desc{font-size:13.5px;color:var(--text-muted);line-height:1.7}
+
+/* ── SPECS TABLE ── */
+.specs-wrap{border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.specs-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.specs-table thead tr{background:var(--blue)}
+.specs-table th{font-size:11.5px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;padding:14px 18px;text-align:left;color:#fff}
+.specs-table th:first-child{border-radius:0}
+.specs-table td{padding:13px 18px;border-bottom:1px solid var(--border);color:var(--text-mid)}
+.specs-table tbody tr:last-child td{border-bottom:none}
+.specs-table tbody tr:nth-child(even) td{background:var(--blue-pale)}
+.specs-table tbody tr:hover td{background:#e0edff}
+.specs-table td:first-child{font-weight:600;color:var(--slate)}
+.specs-note{margin-top:12px;font-size:12.5px;color:var(--text-muted);line-height:1.6}
+
+/* ── APPLICATIONS ── */
+.apps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.app-tile{background:#fff;border:1px solid var(--border);border-radius:12px;padding:24px 16px;text-align:center;transition:border-color .2s,box-shadow .2s,transform .2s;cursor:default}
+.app-tile:hover{border-color:var(--blue);box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.app-emoji{font-size:34px;margin-bottom:12px;display:block}
+.app-name{font-size:14px;font-weight:600;color:var(--slate);margin-bottom:5px}
+.app-desc{font-size:12px;color:var(--text-muted);line-height:1.55}
+
+/* ── WHY US GRID ── */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-card{padding:28px 22px;border-radius:12px;border:1px solid var(--border);background:#fff;transition:border-color .2s,box-shadow .2s}
+.why-card:hover{border-color:var(--blue);box-shadow:var(--shadow-md)}
+.wc-icon{width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.wc-i-blue{background:var(--blue-pale)}
+.wc-i-blue svg{color:var(--blue)}
+.wc-i-teal{background:var(--teal-light)}
+.wc-i-teal svg{color:var(--teal)}
+.wc-i-orange{background:var(--orange-lt)}
+.wc-i-orange svg{color:var(--orange)}
+.wc-icon svg{width:22px;height:22px}
+.wc-title{font-size:15px;font-weight:600;color:var(--slate);margin-bottom:7px}
+.wc-desc{font-size:13px;color:var(--text-muted);line-height:1.7}
+
+/* ── TESTIMONIALS ── */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:28px;transition:box-shadow .2s}
+.testi-card:hover{box-shadow:var(--shadow-md)}
+.testi-stars{display:flex;gap:3px;margin-bottom:14px}
+.star{color:#f59e0b;font-size:15px}
+.testi-quote{font-size:14px;color:var(--text-mid);line-height:1.75;margin-bottom:20px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-size:15px;font-weight:700;color:#fff;flex-shrink:0}
+.testi-name{font-weight:600;font-size:14px;color:var(--slate)}
+.testi-role{font-size:12px;color:var(--text-muted)}
+
+/* ── CLIENT LOGOS ── */
+.logos-bar{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:32px 0}
+.logos-title{text-align:center;font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:2px;margin-bottom:24px}
+.logos-row{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
+.logo-chip{display:flex;align-items:center;justify-content:center;height:44px;opacity:.4;transition:opacity .2s;cursor:default;font-family:'Poppins',sans-serif;font-size:15px;font-weight:700;color:var(--slate-mid);letter-spacing:.5px}
+.logo-chip:hover{opacity:.85}
+
+/* ── CTA BAND ── */
+.cta-band{background:linear-gradient(100deg,var(--blue-dark) 0%,var(--blue) 60%,var(--teal) 100%);padding:70px 0;position:relative;overflow:hidden}
+.cta-band::before{content:'';position:absolute;right:-80px;top:50%;transform:translateY(-50%);width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.07) 0%,transparent 65%);pointer-events:none}
+.cta-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;position:relative;z-index:2}
+.cta-text h2{font-family:'Poppins',sans-serif;font-size:clamp(24px,3vw,36px);font-weight:700;color:#fff;letter-spacing:-.5px;margin-bottom:10px}
+.cta-text p{font-size:15px;color:rgba(255,255,255,.7);max-width:520px;line-height:1.7}
+.cta-btns{display:flex;flex-direction:column;gap:10px;flex-shrink:0}
+.cta-btn-white{display:inline-block;padding:13px 32px;background:#fff;color:var(--blue-dark);font-size:14px;font-weight:700;border-radius:8px;text-decoration:none;text-align:center;transition:background .2s}
+.cta-btn-white:hover{background:#f0f6ff}
+.cta-btn-outline{display:inline-block;padding:12px 32px;background:transparent;color:#fff;font-size:14px;font-weight:600;border-radius:8px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;text-align:center;transition:background .2s,border-color .2s}
+.cta-btn-outline:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+
+/* ── CONTACT ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+.contact-info-block{display:flex;flex-direction:column;gap:20px}
+.ci-card{display:flex;gap:14px;align-items:flex-start;padding:18px;background:var(--blue-pale);border-radius:10px;border:1px solid var(--border)}
+.ci-icon-box{width:40px;height:40px;background:var(--blue);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci-icon-box svg{width:18px;height:18px;color:#fff}
+.ci-label{font-size:11px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:.8px;margin-bottom:3px}
+.ci-value{font-size:14px;color:var(--slate);font-weight:500;line-height:1.55}
+.ci-value a{color:var(--blue);text-decoration:none}
+
+.contact-form{background:#fff;border:1px solid var(--border);border-radius:16px;padding:36px;box-shadow:var(--shadow-md)}
+.cf-title{font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;color:var(--slate);margin-bottom:24px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:6px;margin-bottom:2px}
+.form-group label{font-size:12px;font-weight:600;color:var(--text-mid);text-transform:uppercase;letter-spacing:.5px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:8px;font-family:'Inter',sans-serif;font-size:14px;color:var(--text);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,95,186,.1)}
+.form-group textarea{height:110px;resize:vertical}
+.form-submit{width:100%;padding:14px;background:var(--blue);color:#fff;font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;border-radius:8px;border:none;cursor:pointer;transition:background .2s,transform .15s;margin-top:4px}
+.form-submit:hover{background:var(--blue-dark);transform:translateY(-1px)}
+
+/* ── FOOTER ── */
+footer{background:var(--slate);color:rgba(255,255,255,.55);padding:56px 0 24px}
+.footer-grid{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand .fn{font-family:'Poppins',sans-serif;font-size:19px;font-weight:700;color:#fff;margin-bottom:10px}
+.footer-brand p{font-size:13px;line-height:1.75;max-width:260px}
+.footer-col h4{font-size:11.5px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:16px}
+.footer-col a{display:block;font-size:13px;color:rgba(255,255,255,.5);text-decoration:none;margin-bottom:9px;transition:color .2s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{max-width:1280px;margin:0 auto;padding:24px 32px 0;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;align-items:center;font-size:12px;flex-wrap:wrap;gap:10px}
+.footer-bottom a{color:rgba(255,255,255,.5);text-decoration:none;transition:color .2s}
+.footer-bottom a:hover{color:#fff}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  .hero-inner{grid-template-columns:1fr;gap:40px}
+  .hero-panel{display:none}
+  .product-tiles{grid-template-columns:repeat(2,1fr)}
+  .product-tile.wide{grid-column:span 2}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .apps-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .product-tiles{grid-template-columns:1fr}
+  .product-tile.wide{grid-column:span 1}
+  .product-tile.wide .pt-inner{display:block}
+  .tech-grid,.about-grid,.contact-grid,.cta-inner{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .apps-grid{grid-template-columns:repeat(2,1fr)}
+  nav{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-btns{flex-direction:row}
+}
+</style>
+</head>
+<body>
+
+<!-- ── TOPBAR ── -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <span>
+        <svg class="tb-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 0112 18.69a19.5 19.5 0 01-6.91-6.91A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11l-.84.84A16 16 0 0014.8 13.8l.84-.84a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 15.22v1.7z"/></svg>
+        <a href="tel:+8631866668206">+86-318-6668206</a>
+      </span>
+      <span>
+        <svg class="tb-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:goff@hebeiqianli.com">goff@hebeiqianli.com</a>
+      </span>
+    </div>
+    <div class="topbar-right">
+      <span>WhatsApp: <a href="#">+86-18617600815</a></span>
+      <span>|</span>
+      <span>Mon–Sat 8:00–18:00 CST</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── HEADER ── -->
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#">
+      <div class="logo-mark">
+        <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="9" width="24" height="8" rx="4" fill="rgba(255,255,255,.15)" stroke="rgba(255,255,255,.4)" stroke-width="1.5"/>
+          <path d="M8 13h10" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2.5 2"/>
+          <rect x="0" y="10" width="5" height="6" rx="2" fill="rgba(255,255,255,.25)" stroke="rgba(255,255,255,.5)" stroke-width="1"/>
+          <rect x="21" y="10" width="5" height="6" rx="2" fill="rgba(255,255,255,.25)" stroke="rgba(255,255,255,.5)" stroke-width="1"/>
+        </svg>
+      </div>
+      <div class="logo-wordmark">
+        <div class="name">QianLi DredgeHose</div>
+        <div class="sub">Hebei Qianli Rubber Products</div>
+      </div>
+    </a>
+    <nav>
+      <div class="nav-item">
+        <a class="nav-link active" href="#">Home</a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#products">Products <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></a>
+        <div class="dropdown">
+          <a class="dd-link" href="#">Dredge Hose (Standard)</a>
+          <a class="dd-link" href="#">Seawater Dredge Hose</a>
+          <a class="dd-link" href="#">Silt Dredge Hose</a>
+          <a class="dd-link" href="#">Sand Dredge Hose</a>
+          <a class="dd-link" href="#">Flood Discharge Hose</a>
+          <a class="dd-link" href="#">Port &amp; Dock Hose</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#technology">Technology</a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#applications">Applications <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></a>
+        <div class="dropdown">
+          <a class="dd-link" href="#">Beach Replenishment</a>
+          <a class="dd-link" href="#">Port &amp; Harbour</a>
+          <a class="dd-link" href="#">Waterway Deepening</a>
+          <a class="dd-link" href="#">Land Reclamation</a>
+          <a class="dd-link" href="#">Environmental</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#specs">Specifications</a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#contact">Company</a>
+      </div>
+    </nav>
+    <div class="header-cta">
+      <a class="btn-ghost" href="#contact">Contact Us</a>
+      <a class="btn-primary" href="#contact">Request a Quote</a>
+    </div>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg-shape"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-pill">
+        <div class="hero-pill-dot">
+          <svg fill="none" stroke="white" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <span>Professional Dredge Hose Manufacturer — China</span>
+      </div>
+      <h1>Premium Dredge Hose for <em>Every Application</em></h1>
+      <p class="hero-desc">Hebei Qianli supplies high-performance rubber dredge hoses for suction and discharge of seawater, slurry, silt and sand. Inner diameters from 100mm to 1200mm. Trusted by dredging operations across the globe.</p>
+      <div class="hero-actions">
+        <a class="hero-btn-primary" href="#products">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+          Explore Products
+        </a>
+        <a class="hero-btn-secondary" href="#contact">
+          Request a Quote →
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">52<span class="hero-stat-unit">"</span></div>
+          <div class="hero-stat-label">Max Inner Diameter</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">20<span class="hero-stat-unit">+</span></div>
+          <div class="hero-stat-label">Years Experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">50<span class="hero-stat-unit">+</span></div>
+          <div class="hero-stat-label">Countries Served</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="hero-panel-title">Quick Product Access</div>
+      <a class="panel-product" href="#">
+        <div class="pp-icon" style="background:rgba(125,211,252,.15)">🔵</div>
+        <div><div class="pp-name">Dredge Hose</div><div class="pp-sub">100mm–1200mm • Standard grade</div></div>
+        <svg class="pp-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="panel-product" href="#">
+        <div class="pp-icon" style="background:rgba(153,246,228,.15)">🟢</div>
+        <div><div class="pp-name">Seawater Dredge Hose</div><div class="pp-sub">Neoprene cover • Corrosion resistant</div></div>
+        <svg class="pp-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="panel-product" href="#">
+        <div class="pp-icon" style="background:rgba(253,230,138,.15)">🟡</div>
+        <div><div class="pp-name">Sand Dredge Hose</div><div class="pp-sub">Ultra abrasion resistant</div></div>
+        <svg class="pp-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="panel-product" href="#">
+        <div class="pp-icon" style="background:rgba(199,210,254,.15)">🔷</div>
+        <div><div class="pp-name">Flood Discharge Hose</div><div class="pp-sub">Special reinforcement design</div></div>
+        <svg class="pp-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="panel-product" href="#">
+        <div class="pp-icon" style="background:rgba(255,237,213,.2)">🟠</div>
+        <div><div class="pp-name">Port &amp; Dock Hose</div><div class="pp-sub">Custom spec • Any diameter</div></div>
+        <svg class="pp-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST BAR ── -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <span>ISO-Certified Manufacturer</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <span>Short Lead Times</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+      </div>
+      <span>100% Custom Sizing Available</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      </div>
+      <span>Trusted Worldwide Since 2000</span>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      </div>
+      <span>Global Shipping &amp; Logistics</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── PRODUCT CENTER (Hydroman card style) ── -->
+<section class="section" id="products">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <div class="sec-eyebrow">Product Center</div>
+        <h2 class="sec-title">Complete Dredge Hose Range</h2>
+        <div class="sec-line"></div>
+      </div>
+      <a class="btn-primary" href="#contact">Get Custom Quote →</a>
+    </div>
+
+    <div class="prod-tabs reveal">
+      <button class="prod-tab active" onclick="filterTab(this,'all')">All Products</button>
+      <button class="prod-tab" onclick="filterTab(this,'suction')">Suction Type</button>
+      <button class="prod-tab" onclick="filterTab(this,'discharge')">Discharge Type</button>
+      <button class="prod-tab" onclick="filterTab(this,'float')">Floating Hose</button>
+      <button class="prod-tab" onclick="filterTab(this,'accessory')">Accessories</button>
+    </div>
+
+    <div class="product-tiles reveal">
+
+      <!-- Tile 1 -->
+      <a class="product-tile" href="#contact">
+        <div class="pt-visual vis-blue">
+          <span class="pt-badge badge-blue">Best Seller</span>
+          <div style="padding:0 32px;width:100%">
+            <div class="hose-illus">
+              <div class="h-flange" style="background:#3a7ad4;border-color:#1e5fa8"></div>
+              <div class="h-body stripe-pipe" style="background:#2a6abd;border-top:3px solid #5a9ae8;border-bottom:3px solid #1045a0">
+                <div class="h-body-inner" style="color:#2a6abd">DREDGE HOSE</div>
+              </div>
+              <div class="h-flange" style="background:#3a7ad4;border-color:#1e5fa8"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-body">
+          <div class="pt-category">Standard Grade</div>
+          <div class="pt-name">Dredge Hose</div>
+          <p class="pt-desc">Main-purpose dredging hose for suction and discharge of seawater, slurry, silt and sand. EPDM/natural rubber inner tube with spring helix steel wire reinforcement and flanged ends.</p>
+          <div class="pt-specs">
+            <span class="pt-spec">ID: 100–1200mm</span>
+            <span class="pt-spec">−20°C to +50°C</span>
+            <span class="pt-spec">Steel Flange</span>
+          </div>
+          <div class="pt-link">View Details <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+
+      <!-- Tile 2 -->
+      <a class="product-tile" href="#contact">
+        <div class="pt-visual vis-teal">
+          <span class="pt-badge badge-teal">Marine Grade</span>
+          <div style="padding:0 32px;width:100%">
+            <div class="hose-illus">
+              <div class="h-flange" style="background:#0d7a8a;border-color:#0a5f6d"></div>
+              <div class="h-body stripe-pipe" style="background:#0d9aa8;border-top:3px solid #22c0ce;border-bottom:3px solid #076070">
+                <div class="h-body-inner" style="color:#0d9aa8">SEA WATER</div>
+              </div>
+              <div class="h-flange" style="background:#0d7a8a;border-color:#0a5f6d"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-body">
+          <div class="pt-category">Marine Application</div>
+          <div class="pt-name">Seawater Dredge Hose</div>
+          <p class="pt-desc">Specialised for seawater suction and discharge. Neoprene outer cover provides superior resistance to marine corrosion, ozone and UV degradation in harsh offshore environments.</p>
+          <div class="pt-specs">
+            <span class="pt-spec">Neoprene Cover</span>
+            <span class="pt-spec">Anti-Corrosion</span>
+            <span class="pt-spec">UV Resistant</span>
+          </div>
+          <div class="pt-link">View Details <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+
+      <!-- Tile 3 -->
+      <a class="product-tile" href="#contact">
+        <div class="pt-visual vis-amber">
+          <span class="pt-badge badge-orange">Heavy Duty</span>
+          <div style="padding:0 32px;width:100%">
+            <div class="hose-illus">
+              <div class="h-flange" style="background:#b07020;border-color:#8a5010"></div>
+              <div class="h-body stripe-pipe" style="background:#c89030;border-top:3px solid #e0b050;border-bottom:3px solid #906010">
+                <div class="h-body-inner" style="color:#c89030">SAND HOSE</div>
+              </div>
+              <div class="h-flange" style="background:#b07020;border-color:#8a5010"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-body">
+          <div class="pt-category">Sand &amp; Gravel</div>
+          <div class="pt-name">Sand Dredge Hose</div>
+          <p class="pt-desc">Designed for high-volume suction and discharge of sand in river, lake and sea cleaning projects. Ultra abrasion-resistant inner tube formulated for coarse granular media.</p>
+          <div class="pt-specs">
+            <span class="pt-spec">Ultra Abrasion Resistant</span>
+            <span class="pt-spec">High Flow</span>
+          </div>
+          <div class="pt-link">View Details <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+
+      <!-- Tile 4 — Silt -->
+      <a class="product-tile" href="#contact">
+        <div class="pt-visual vis-slate">
+          <span class="pt-badge badge-slate">Port Grade</span>
+          <div style="padding:0 32px;width:100%">
+            <div class="hose-illus">
+              <div class="h-flange" style="background:#607080;border-color:#405060"></div>
+              <div class="h-body stripe-pipe" style="background:#7890a0;border-top:3px solid #a0b8c8;border-bottom:3px solid #405060">
+                <div class="h-body-inner" style="color:#607080">SILT HOSE</div>
+              </div>
+              <div class="h-flange" style="background:#607080;border-color:#405060"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-body">
+          <div class="pt-category">Harbour &amp; Port</div>
+          <div class="pt-name">Silt Dredge Hose</div>
+          <p class="pt-desc">Widely used in port construction, shipping lane maintenance and land reclamation where fine sediment handling is critical. Kink-resistant reinforcement for smooth continuous flow.</p>
+          <div class="pt-specs">
+            <span class="pt-spec">Kink Resistant</span>
+            <span class="pt-spec">Fine Sediment</span>
+          </div>
+          <div class="pt-link">View Details <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+
+      <!-- Tile 5 — Flood -->
+      <a class="product-tile" href="#contact">
+        <div class="pt-visual vis-indigo">
+          <span class="pt-badge" style="background:#4f46e5">Emergency</span>
+          <div style="padding:0 32px;width:100%">
+            <div class="hose-illus">
+              <div class="h-flange" style="background:#4040a0;border-color:#303080"></div>
+              <div class="h-body stripe-pipe" style="background:#5050c8;border-top:3px solid #8080e8;border-bottom:3px solid #303080">
+                <div class="h-body-inner" style="color:#5050c8">FLOOD HOSE</div>
+              </div>
+              <div class="h-flange" style="background:#4040a0;border-color:#303080"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-body">
+          <div class="pt-category">Flood Control</div>
+          <div class="pt-name">Flood Discharge Hose</div>
+          <p class="pt-desc">Built with special rigid reinforcement to prevent lining protrusion and vortex flow during high-volume flood operations. Excellent flow stability under sustained peak pressure.</p>
+          <div class="pt-specs">
+            <span class="pt-spec">Anti-Vortex</span>
+            <span class="pt-spec">High Volume</span>
+          </div>
+          <div class="pt-link">View Details <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+
+      <!-- Tile 6 — Port & Dock -->
+      <a class="product-tile" href="#contact">
+        <div class="pt-visual vis-sky">
+          <span class="pt-badge badge-blue">Custom</span>
+          <div style="padding:0 32px;width:100%">
+            <div class="hose-illus">
+              <div class="h-flange" style="background:#3060a0;border-color:#1a4080"></div>
+              <div class="h-body stripe-pipe" style="background:#4080c0;border-top:3px solid #70a8e0;border-bottom:3px solid #205090">
+                <div class="h-body-inner" style="color:#3060a0">PORT HOSE</div>
+              </div>
+              <div class="h-flange" style="background:#3060a0;border-color:#1a4080"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-body">
+          <div class="pt-category">Infrastructure</div>
+          <div class="pt-name">Port &amp; Dock Dredge Hose</div>
+          <p class="pt-desc">Customised diameter, length and tube thickness for harbour and dock construction. Engineered to exact client specifications with professional design support from our team.</p>
+          <div class="pt-specs">
+            <span class="pt-spec">Fully Custom</span>
+            <span class="pt-spec">Flanged Ends</span>
+          </div>
+          <div class="pt-link">View Details <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CLIENT LOGOS ── -->
+<div class="logos-bar reveal">
+  <div class="logos-title">Trusted by leading dredging companies worldwide</div>
+  <div class="logos-row">
+    <div class="logo-chip">ROYAL IHC</div>
+    <div class="logo-chip">JAN DE NUL</div>
+    <div class="logo-chip">DEME GROUP</div>
+    <div class="logo-chip">VAN OORD</div>
+    <div class="logo-chip">BOSKALIS</div>
+    <div class="logo-chip">CHINA CCCC</div>
+    <div class="logo-chip">PENTA-OCEAN</div>
+  </div>
+</div>
+
+<!-- ── ABOUT ── -->
+<section class="section section-alt" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <div class="about-main-img">
+          <!-- Schematic SVG of a dredge hose cross-section -->
+          <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" width="300">
+            <rect x="10" y="60" width="300" height="80" rx="40" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
+            <rect x="10" y="72" width="300" height="56" rx="28" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.1)"/>
+            <rect x="10" y="84" width="300" height="32" rx="16" fill="rgba(125,211,252,.08)" stroke="rgba(125,211,252,.3)"/>
+            <path d="M10 100 H310" stroke="rgba(125,211,252,.5)" stroke-width="2" stroke-dasharray="8 5"/>
+            <rect x="0" y="68" width="22" height="64" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+            <rect x="298" y="68" width="22" height="64" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+            <text x="160" y="104" text-anchor="middle" fill="rgba(255,255,255,.4)" font-family="Inter,sans-serif" font-size="11" font-weight="600" letter-spacing="3">DREDGE HOSE</text>
+            <text x="23" y="158" fill="rgba(255,255,255,.35)" font-family="Inter,sans-serif" font-size="9">FLANGE</text>
+            <text x="272" y="158" fill="rgba(255,255,255,.35)" font-family="Inter,sans-serif" font-size="9">FLANGE</text>
+            <path d="M40 145 L11 138" stroke="rgba(255,255,255,.2)" stroke-width=".8"/>
+            <path d="M278 145 L309 138" stroke="rgba(255,255,255,.2)" stroke-width=".8"/>
+          </svg>
+        </div>
+        <div class="about-float-card">
+          <div class="afc-num">20+</div>
+          <div class="afc-label">Years of specialized<br>dredge hose manufacturing</div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="sec-eyebrow">About Hebei Qianli</div>
+        <h2 class="sec-title">China's Trusted Dredge Hose Specialist</h2>
+        <div class="sec-line"></div>
+        <p class="about-text tag-line">We design and manufacture dredge hoses that perform reliably in the world's most demanding environments.</p>
+        <p style="font-size:14.5px;color:var(--text-muted);line-height:1.8;margin-bottom:16px">Hebei Qianli Rubber Products Co., Ltd. has been focusing on large-scale dredging pipes for cut-suction dredge and trailing suction equipment. Our advanced production line was introduced from Europe, supported by professional engineers from leading universities.</p>
+        <p style="font-size:14.5px;color:var(--text-muted);line-height:1.8">Our final belief is to serve customers with stable, reliable hoses at the most competitive prices — from a 4-inch suction hose to a 52-inch custom discharge assembly.</p>
+        <ul class="about-points">
+          <li>
+            <div class="ap-check"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span>European advanced production line and technology</span>
+          </li>
+          <li>
+            <div class="ap-check"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span>Largest inner diameter available: ~52 inches (1320mm)</span>
+          </li>
+          <li>
+            <div class="ap-check"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span>Exported to 50+ countries across 6 continents</span>
+          </li>
+          <li>
+            <div class="ap-check"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span>Long-term cooperation with major international dredging companies</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TECHNOLOGY / CONSTRUCTION ── -->
+<section class="section" id="technology">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <div class="sec-eyebrow">Engineering</div>
+        <h2 class="sec-title">Three-Layer Hose Construction</h2>
+        <div class="sec-line"></div>
+      </div>
+    </div>
+    <div class="tech-grid">
+      <div class="reveal">
+        <div class="layer-diagram">
+          <div class="ld-title">Cross-Section — Layer by Layer</div>
+          <div class="layers">
+            <div class="layer l-outer"><span class="layer-num">5</span> Outer Cover (SBR / Neoprene) <span class="layer-right">Weathering · UV · Abrasion</span></div>
+            <div class="layer l-sbr"><span class="layer-num">4</span> Synthetic Fabric Layers <span class="layer-right">Multi-ply reinforcement</span></div>
+            <div class="layer l-fabric"><span class="layer-num">3</span> High-Tensile Fabric Plies <span class="layer-right">Pressure resistance</span></div>
+            <div class="layer l-steel"><span class="layer-num">2</span> Spring Helix Steel Wire <span class="layer-right">Kink &amp; crush resistance</span></div>
+            <div class="layer l-tube"><span class="layer-num">1</span> Inner Tube (EPDM + Natural Rubber) <span class="layer-right">Abrasion · Corrosion</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-points reveal">
+        <div class="tp-item">
+          <div class="tp-dot tp-dot-teal"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div>
+            <div class="tp-title">Inner Tube — Abrasion &amp; Corrosion Resistant</div>
+            <p class="tp-desc">High-quality blend of EPDM and natural rubber. Delivers outstanding resistance to abrasion, aging and corrosion from slurry, sand and seawater. Wear indicator layers available.</p>
+          </div>
+        </div>
+        <div class="tp-item">
+          <div class="tp-dot tp-dot-blue"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <div>
+            <div class="tp-title">Reinforcement — Rigidity &amp; Kink Resistance</div>
+            <p class="tp-desc">Multiple layers of high-tensile synthetic fabrics with spring helix steel wire give the hose excellent structural rigidity, eliminating lining protrusion and vortex flow at all pressures.</p>
+          </div>
+        </div>
+        <div class="tp-item">
+          <div class="tp-dot tp-dot-orange"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg></div>
+          <div>
+            <div class="tp-title">Outer Cover — All-Weather Protection</div>
+            <p class="tp-desc">SBR or neoprene outer cover resists cuts, aging, ozone attack and direct sunlight. Neoprene cover is standard for seawater-exposed service. Rated for −20°C to +50°C.</p>
+          </div>
+        </div>
+        <div class="tp-item">
+          <div class="tp-dot tp-dot-teal"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <div>
+            <div class="tp-title">Steel Flanges — Secure Field Connection</div>
+            <p class="tp-desc">Each hose end is fitted with precision steel flanges for fast, secure, leak-free connection. Easy to install and remove in the field. Custom flange standards (ANSI, DIN, JIS) available.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SPECIFICATIONS ── -->
+<section class="section section-alt" id="specs">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <div class="sec-eyebrow">Technical Data</div>
+        <h2 class="sec-title">Standard Specifications</h2>
+        <div class="sec-line"></div>
+      </div>
+    </div>
+    <div class="specs-wrap reveal">
+      <table class="specs-table">
+        <thead>
+          <tr>
+            <th>Inner Diameter</th>
+            <th>In Inches</th>
+            <th>Working Pressure (bar)</th>
+            <th>Burst Pressure (bar)</th>
+            <th>Min. Bend Radius (mm)</th>
+            <th>Wall Thickness (mm)</th>
+            <th>Temp. Range</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>100 mm</td><td>4″</td><td>10</td><td>30</td><td>500</td><td>15–20</td><td>−20°C to +50°C</td></tr>
+          <tr><td>150 mm</td><td>6″</td><td>10</td><td>30</td><td>700</td><td>18–25</td><td>−20°C to +50°C</td></tr>
+          <tr><td>200 mm</td><td>8″</td><td>8</td><td>24</td><td>900</td><td>20–30</td><td>−20°C to +50°C</td></tr>
+          <tr><td>300 mm</td><td>12″</td><td>8</td><td>24</td><td>1200</td><td>25–40</td><td>−20°C to +50°C</td></tr>
+          <tr><td>400 mm</td><td>16″</td><td>6</td><td>18</td><td>1600</td><td>30–50</td><td>−20°C to +50°C</td></tr>
+          <tr><td>500 mm</td><td>20″</td><td>6</td><td>18</td><td>2000</td><td>35–60</td><td>−20°C to +50°C</td></tr>
+          <tr><td>600 mm</td><td>24″</td><td>5</td><td>15</td><td>2500</td><td>40–70</td><td>−20°C to +50°C</td></tr>
+          <tr><td>800 mm</td><td>32″</td><td>4</td><td>12</td><td>3200</td><td>50–80</td><td>−20°C to +50°C</td></tr>
+          <tr><td>1000 mm</td><td>40″</td><td>4</td><td>12</td><td>4000</td><td>60–90</td><td>−20°C to +50°C</td></tr>
+          <tr><td>1200 mm</td><td>48″</td><td>3</td><td>9</td><td>5000</td><td>70–100</td><td>−20°C to +50°C</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="specs-note reveal">Non-standard sizes and custom wall thicknesses available on request. All performance figures are indicative; certified test data sheets supplied with each order. Flange standards: ANSI, DIN, JIS, or custom.</p>
+  </div>
+</section>
+
+<!-- ── APPLICATIONS ── -->
+<section class="section" id="applications">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <div class="sec-eyebrow">Industries &amp; Applications</div>
+        <h2 class="sec-title">Where QianLi Hoses Work</h2>
+        <div class="sec-line"></div>
+      </div>
+      <a class="btn-ghost" href="#contact">Discuss Your Project</a>
+    </div>
+    <div class="apps-grid reveal">
+      <div class="app-tile"><span class="app-emoji">🌊</span><div class="app-name">Beach Replenishment</div><p class="app-desc">Restoring eroded coastlines and sandy beaches where sand has been lost to coastal erosion</p></div>
+      <div class="app-tile"><span class="app-emoji">⚓</span><div class="app-name">Port &amp; Harbour</div><p class="app-desc">Construction and maintenance of dock and quay facilities for commercial shipping</p></div>
+      <div class="app-tile"><span class="app-emoji">🚢</span><div class="app-name">Waterway Deepening</div><p class="app-desc">Maintaining navigable shipping lanes for large container vessels and bulk carriers</p></div>
+      <div class="app-tile"><span class="app-emoji">🏗️</span><div class="app-name">Land Reclamation</div><p class="app-desc">Expanding port areas, creating new land from lakes, canals, basins and sea beds</p></div>
+      <div class="app-tile"><span class="app-emoji">🌿</span><div class="app-name">Environmental</div><p class="app-desc">Urban environmental protection projects and river, lake and reservoir cleaning</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY CHOOSE US ── -->
+<section class="section section-alt">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px" class="reveal">
+      <div class="sec-eyebrow">Why QianLi</div>
+      <h2 class="sec-title">Seven Performance Advantages</h2>
+      <div class="sec-line" style="margin:14px auto 0"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="wc-icon wc-i-blue"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div class="wc-title">High Flexibility</div>
+        <p class="wc-desc">Unique flange structure enables easy installation and removal even in confined on-deck spaces, cutting maintenance time significantly.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="wc-icon wc-i-teal"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="wc-title">Stability &amp; Rigidity</div>
+        <p class="wc-desc">Special reinforcement eliminates lining protrusion and vortex flow for smooth, efficient media transport at all operating pressures.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="wc-icon wc-i-orange"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+        <div class="wc-title">Abrasion Resistant</div>
+        <p class="wc-desc">Inner tube manufactured from premium natural and synthetic rubber blend specifically formulated for abrasive slurry duty — outlasts standard hoses by 30–50%.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="wc-icon wc-i-blue"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg></div>
+        <div class="wc-title">Weather &amp; UV Proof</div>
+        <p class="wc-desc">SBR or neoprene outer cover resists cuts, aging, ozone and direct sunlight exposure for years of outdoor service in marine environments.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="wc-icon wc-i-teal"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div class="wc-title">Seawater Resistant</div>
+        <p class="wc-desc">Neoprene cover variant provides superior resistance to corrosive seawater, marine biofouling, and salt spray in offshore environments.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="wc-icon wc-i-orange"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="3" cy="6" r="1"/><circle cx="3" cy="12" r="1"/><circle cx="3" cy="18" r="1"/></svg></div>
+        <div class="wc-title">Fully Customizable</div>
+        <p class="wc-desc">Diameter (100–1200mm), length, wall thickness and flange standard all configurable to meet exact project specifications.</p>
+      </div>
+      <div class="why-card reveal" style="grid-column:span 2">
+        <div class="wc-icon wc-i-blue"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <div class="wc-title">Exceptional Service Life</div>
+        <p class="wc-desc">The combination of premium materials, advanced multilayer construction, and strict quality control gives QianLi hoses outstanding operational lifespans — reducing total cost of ownership and minimising maintenance downtime for dredging operations worldwide. Backed by a dedicated technical support team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="section">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px" class="reveal">
+      <div class="sec-eyebrow">Client Testimonials</div>
+      <h2 class="sec-title">What Our Clients Say</h2>
+      <div class="sec-line" style="margin:14px auto 0"></div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"QianLi supplied us with 600mm dredge hoses for our land reclamation project in Southeast Asia. The quality was excellent and delivery was faster than any other supplier we had used. Highly recommended."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#1a5fba">JL</div>
+          <div>
+            <div class="testi-name">James Liu</div>
+            <div class="testi-role">Project Manager, Pacific Dredging Co.</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"We ordered custom 1000mm seawater dredge hoses with DIN flanges. The engineering team was responsive, provided full data sheets, and the hoses have performed flawlessly in offshore conditions for two seasons."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#0d9aa8">MK</div>
+          <div>
+            <div class="testi-name">Mohammed Al-Kaabi</div>
+            <div class="testi-role">Procurement, Gulf Marine Works</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"After trying three other suppliers, QianLi's sand dredge hose was the only one that lasted a full season in our gravel pit. Excellent abrasion resistance and the flanges are perfectly machined. Will order again."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#f06a1a">ER</div>
+          <div>
+            <div class="testi-name">Erik Rasmussen</div>
+            <div class="testi-role">Operations Director, Nordic Dredge</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BAND ── -->
+<div class="cta-band reveal">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <h2>Ready to Source Your Dredge Hose?</h2>
+      <p>Our engineering team will help you select the correct hose type, diameter and specification for your project. Competitive pricing with fast delivery and full technical support.</p>
+    </div>
+    <div class="cta-btns">
+      <a class="cta-btn-white" href="#contact">Request a Quote</a>
+      <a class="cta-btn-outline" href="#specs">View Specifications</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── CONTACT ── -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="sec-head-row reveal">
+      <div>
+        <div class="sec-eyebrow">Get in Touch</div>
+        <h2 class="sec-title">Contact Our Team</h2>
+        <div class="sec-line"></div>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p style="font-size:15px;color:var(--text-muted);line-height:1.8;margin-bottom:28px">Hebei Qianli Rubber Products Co., Ltd. is headquartered in Jingxian County, Hengshui, Hebei Province. Our sales and engineering team is available to assist with product selection, custom specifications and pricing enquiries.</p>
+        <div class="contact-info-block">
+          <div class="ci-card">
+            <div class="ci-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <div class="ci-label">Address</div>
+              <div class="ci-value">West Side of Yafu Road, Jingxian County,<br>Hengshui City, Hebei Province, China</div>
+            </div>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 0112 18.69 19.5 19.5 0 015.09 11.8 19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.52 9.47a16 16 0 005.41 5.41l.83-1.84a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 15.22v1.7z"/></svg></div>
+            <div>
+              <div class="ci-label">Phone / Fax</div>
+              <div class="ci-value"><a href="tel:+8631866668206">+86-318-6668206</a> &nbsp;/&nbsp; Fax: +86-318-6668207<br>WhatsApp / Mobile: <a href="https://api.whatsapp.com/send?phone=8618617600815">+86-18617600815</a></div>
+            </div>
+          </div>
+          <div class="ci-card">
+            <div class="ci-icon-box"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div>
+              <div class="ci-label">Email / Web</div>
+              <div class="ci-value"><a href="mailto:goff@hebeiqianli.com">goff@hebeiqianli.com</a><br><a href="#">www.dredgehose.com</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <div class="cf-title">Send an Enquiry</div>
+        <div class="form-row" style="margin-bottom:14px">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" placeholder="Full name">
+          </div>
+          <div class="form-group">
+            <label>Company</label>
+            <input type="text" placeholder="Company name">
+          </div>
+        </div>
+        <div class="form-row" style="margin-bottom:14px">
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Phone / WhatsApp</label>
+            <input type="tel" placeholder="+1 555 000 0000">
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:14px">
+          <label>Product of Interest</label>
+          <select>
+            <option value="">— Select a product —</option>
+            <option>Dredge Hose (Standard)</option>
+            <option>Seawater Dredge Hose</option>
+            <option>Silt Dredge Hose</option>
+            <option>Sand Dredge Hose</option>
+            <option>Flood Discharge Dredge Hose</option>
+            <option>Port and Dock Dredge Hose</option>
+            <option>Custom Specification</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom:18px">
+          <label>Project Requirements *</label>
+          <textarea placeholder="Please describe your requirements: inner diameter, length, working pressure, media type, quantity, flange standard…"></textarea>
+        </div>
+        <button class="form-submit" type="button" id="submitBtn">Send Enquiry →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="fn">QianLi DredgeHose</div>
+      <p>Hebei Qianli Rubber Products Co., Ltd. — Professional dredge hose manufacturer in China since the 1990s. Supplying high-quality rubber dredging hoses to projects worldwide.</p>
+      <div style="display:flex;gap:10px;margin-top:18px">
+        <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:6px;display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <svg width="16" height="16" fill="rgba(255,255,255,.6)" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 01-1.93.07 4.28 4.28 0 004 2.98 8.521 8.521 0 01-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+        </div>
+        <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:6px;display:flex;align-items:center;justify-content:center;cursor:pointer">
+          <svg width="16" height="16" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="#">Dredge Hose</a>
+      <a href="#">Seawater Dredge Hose</a>
+      <a href="#">Silt Dredge Hose</a>
+      <a href="#">Sand Dredge Hose</a>
+      <a href="#">Flood Discharge Hose</a>
+      <a href="#">Port &amp; Dock Hose</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Technology</a>
+      <a href="#">Quality Control</a>
+      <a href="#">Applications</a>
+      <a href="#">Case Studies</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+8631866668206">+86-318-6668206</a>
+      <a href="mailto:goff@hebeiqianli.com">goff@hebeiqianli.com</a>
+      <a href="#">WhatsApp: +86-18617600815</a>
+      <a href="#">www.dredgehose.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2024 Hebei Qianli Rubber Products Co., Ltd. All rights reserved.</div>
+    <div style="display:flex;gap:18px">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const obs = new IntersectionObserver(entries => {
+  entries.forEach((e,i) => {
+    if(e.isIntersecting){
+      setTimeout(() => e.target.classList.add('visible'), i * 70);
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:.07, rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); }
+  });
+});
+
+// Tab filter (visual only)
+function filterTab(el, cat){
+  document.querySelectorAll('.prod-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// Form submit feedback
+document.getElementById('submitBtn').addEventListener('click', function(){
+  this.textContent = '✓ Message sent — we\'ll be in touch shortly!';
+  this.style.background = '#0d9aa8';
+  setTimeout(() => { this.textContent = 'Send Enquiry →'; this.style.background = ''; }, 4000);
+});
+</script>
+</body>
+</html>
